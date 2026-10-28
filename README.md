@@ -4,7 +4,7 @@
 </p>
 
 # 👋 Hi, I'm Imran Choudhary  
-💻 Full-Stack Developer | MERN Enthusiast | Intern @ Xcite Media  
+💻 Full-Stack Developer | MERN  | Intern @ Xcite Media  
 
 🌐 Passionate about building scalable web apps and interactive platforms.  
 📚 Currently learning **Devops**, **GenAi**.  
