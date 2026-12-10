@@ -26,16 +26,38 @@
 - 🎯 Goal: grow as a developer and solve real problems
 
 ---
+## 🚀 Featured Projects
 
-## 📌 Featured Projects
+### 🔥 AnimeXcite
+A live content platform for anime, football and pop culture fans, built and maintained by me.
 
-| Project | About | Stack |
-|---|---|---|
-| 🔥 **[AnimeXcite](https://animexcite.com)** | Live content platform with fan voting and web push alerts | Next.js, MongoDB, Redis |
-| 🤖 **[AI Workspace](https://github.com/Imran65545/My-Workspace)** | Where AI powers your creativity | JavaScript |
-| 💡 **[AI Code Assistant](https://github.com/Imran65545/Vschat)** | Your intelligent coding partner | TypeScript |
-| ✨ **[Promptopia](https://github.com/Imran65545/Promptopia)** | Your AI coding prompt | JavaScript |
-| 🥗 **NutriScan AI** | Food nutrition scanner | Gemini Vision |
+- 🗳️ **Fan Vote Hub** and **Couple Power Index** with season-based voting
+- 🔔 Web push notifications for comment replies (OneSignal)
+- 💳 Payment gateway integration (Easebuzz)
+- ⚡ Performance tuning with ISR and optimized image delivery
+- 🔁 CI/CD pipeline with GitHub Actions
+
+**Stack:** Next.js · MongoDB · Upstash Redis · Cloudinary · Vercel
+
+---
+
+### 🛡️ ClickGuard
+An AI security concept, currently a planned prototype. It aims to watch what happens after you click a link, app or document, check whether that behaviour matches the purpose of the click, and block it if it doesn't.
+
+**Focus:** AI · Cybersecurity · Threat detection
+
+🔗 [View Repository](https://github.com/Imran65545/CLICKGUARD_REPO)
+
+---
+
+### 🥗 NutriScan AI
+A food nutrition scanner that uses Gemini vision to analyse food.
+
+**Stack:** Gemini Vision API
+
+🔗 [View Repository](https://github.com/Imran65545/NUTRISCAN_REPO)
+
+---
 
 ---
 
