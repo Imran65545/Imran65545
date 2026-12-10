@@ -21,7 +21,7 @@ const imran = {
   location: "Mumbai, India",
   education: "B.Sc. IT",
   role: "Full-Stack Developer",
-  building: ["AnimeXcite", "B2B platform @ Ownmor", "3D football game"],
+  building: ["AnimeXcite", "B2B platform @("hidden for company policy") ", "3D football game", "Automations],
   learning: ["DevOps", "GenAI", "RAG", "AI Agents"],
   interests: ["Anime", "Football", "Gaming tech", "Cloud"],
   goal: "Build things people actually use",
@@ -33,7 +33,7 @@ const imran = {
 ## 🚀 Featured Projects
 
 ### 🔥 AnimeXcite
-A live content platform for anime, football and pop culture fans, built and maintained by me.
+A live content platform for anime, football and pop culture fans, built and maintained by me(animexcite.com).
 
 - 🗳️ **Fan Vote Hub** and **Couple Power Index** with season-based voting
 - 🔔 Web push notifications for comment replies (OneSignal)
