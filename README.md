@@ -21,7 +21,7 @@ const imran = {
   location: "Mumbai, India",
   education: "B.Sc. IT",
   role: "Full-Stack Developer",
-  building: ["AnimeXcite", "B2B platform @("hidden for company policy") ", "3D football game", "Automations],
+  building: ["AnimeXcite", "B2B platform @('hidden for company policy') ", "3D football game", "Automations],
   learning: ["DevOps", "GenAI", "RAG", "AI Agents"],
   interests: ["Anime", "Football", "Gaming tech", "Cloud"],
   goal: "Build things people actually use",
